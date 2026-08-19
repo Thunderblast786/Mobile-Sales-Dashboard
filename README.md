@@ -84,5 +84,5 @@ Regional Strategy: Identify cities and regions with strong sales potential.
 Marketing Decisions: Develop targeted promotions based on product and customer trends.
 
 6. Screenshots / Demos
-Show what the dashboard looks like. - ![Alt Text](https://github.com/username/repo/assets/image.png)
+Show what the dashboard looks like. 
 Example: ![Dashboard Preview](https://github.com/Thunderblast786/Mobile-Sales-Dashboard/blob/main/Snapshot%20of%20the%20Dashboard.png)
